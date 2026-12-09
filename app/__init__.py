@@ -1,0 +1,1 @@
+"""ReAnime public metadata API."""
